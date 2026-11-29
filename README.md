@@ -10,8 +10,6 @@
                                                    
 ```
 
-**Taher Ahmed Ashraf**
-
 **CEO & Founder @ Dreabuild · Full-Stack Developer · AI Enthusiast**
 
 Bangladesh 🇧🇩 · [taher.one](https://www.taher.one/) · [hello@taher.one](mailto:hello@taher.one)
