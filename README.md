@@ -10,9 +10,11 @@
                                                    
 ```
 
+**Taher Ahmed Ashraf**
+
 **CEO & Founder @ Dreabuild · Full-Stack Developer · AI Enthusiast**
 
-Bangladesh 🇧🇩 · [taher.one](https://taher.one/) · [hello@taher.one](mailto:hello@taher.one)
+Bangladesh 🇧🇩 · [taher.one](https://www.taher.one/) · [hello@taher.one](mailto:hello@taher.one)
 
 </div>
 
@@ -44,7 +46,7 @@ I write JavaScript for a living and debug it for fun.
 
 ## Connect
 
-[![Portfolio](https://img.shields.io/badge/taher.one-000?style=flat-square&logo=safari&logoColor=white)](https://taher.one)
+[![Portfolio](https://img.shields.io/badge/taher.one-000?style=flat-square&logo=safari&logoColor=white)](https://www.taher.one)
 [![GitHub](https://img.shields.io/badge/GitHub-TaherAhmedAshraf-181717?style=flat-square&logo=github)](https://github.com/TaherAhmedAshraf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-taherahmedashraf-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/taherahmedashraf/)
 [![Email](https://img.shields.io/badge/Email-hello@taher.one-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@taher.one)
